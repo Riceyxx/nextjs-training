@@ -133,7 +133,7 @@ export default function HobbiesPage() {
 
           <div className="bg-card rounded-xl border border-border p-6">
             <p className="text-foreground leading-relaxed">
-              写真撮影全般が好きだけど、実は<span className="font-medium text-primary">撮られる方をもっと愛している</span>
+              写真撮影全般が好きだけど、実は<span className="font-medium text-primary">撮られる方がもっと好き</span>
             </p>
           </div>
         </section>
